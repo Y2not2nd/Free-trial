@@ -229,7 +229,7 @@ async function sendPushNotification(
     }),
   });
 
-  const result = await response.json();
+  const result = (await response.json()) as { data?: { status?: string; message?: string } };
   if (result.data?.status === 'error') {
     throw new Error(result.data.message || 'Push send failed');
   }
