@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/yassi/projects/free-tr/**)",
+      "Bash(npm install)",
+      "Bash(npm run:*)",
+      "Bash(python:*)",
+      "Bash(source:*)",
+      "Bash(npx create-expo-app@latest:*)",
+      "Bash(npm install:*)",
+      "Bash(PGPASSWORD='Monday21!' psql:*)"
+    ]
+  }
+}
